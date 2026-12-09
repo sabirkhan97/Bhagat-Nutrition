@@ -12,52 +12,57 @@ const categories = [
   {
     id: 'whey-protein',
     name: 'WHEY PROTEIN',
-    image: '/images/categories/whey-protein.webp',
+    image: 'https://bhagatnutrition.in/cdn/shop/files/ChatGPT_Image_Sep_20_2026_06_54_28_PM.png?v=1789910691&width=600',
   },
   {
     id: 'isolate-protein',
     name: 'ISOLATE PROTEIN',
-    image: '/images/categories/isolate-protein.webp',
+    image: 'https://bhagatnutrition.in/cdn/shop/files/ChatGPT_Image_Sep_20_2026_06_56_28_PM.png?v=1789910811&width=600',
   },
   {
     id: 'mass-gainer',
     name: 'MASS GAINER',
-    image: '/images/categories/mass-gainer.webp',
+    image: 'https://bhagatnutrition.in/cdn/shop/files/ChatGPT_Image_Sep_20_2026_06_58_22_PM.png?v=1789910929&width=600',
   },
   {
     id: 'creatine',
     name: 'CREATINE',
-    image: '/images/categories/creatine.webp',
+    image: 'https://bhagatnutrition.in/cdn/shop/files/ChatGPT_Image_Sep_20_2026_06_59_46_PM.png?v=1789911019&width=600',
   },
   {
     id: 'pre-workout',
     name: 'PRE WORKOUT',
-    image: '/images/categories/pre-workout.webp',
+    image: 'https://bhagatnutrition.in/cdn/shop/files/ChatGPT_Image_Sep_20_2026_07_00_56_PM.png?v=1789911077&width=600',
   },
   {
     id: 'eaa',
     name: 'EAA',
-    image: '/images/categories/eaa.webp',
+    image: 'https://bhagatnutrition.in/cdn/shop/files/ChatGPT_Image_Sep_20_2026_07_03_06_PM.png?v=1789911200&width=600',
   },
   {
     id: 'multivitamin',
     name: 'MULTI-VITAMIN',
-    image: '/images/categories/multivitamin.webp',
+    image: 'https://bhagatnutrition.in/cdn/shop/files/ChatGPT_Image_Sep_20_2026_07_03_56_PM.png?v=1789911258&width=600',
   },
   {
     id: 'fish-oil',
     name: 'FISH OIL',
-    image: '/images/categories/fish-oil.webp',
+    image: 'https://bhagatnutrition.in/cdn/shop/files/ChatGPT_Image_Sep_20_2026_07_05_00_PM.png?v=1789911322&width=600',
   },
   {
     id: 'glutamine',
     name: 'GLUTAMINE',
-    image: '/images/categories/glutamine.webp',
+    image: 'https://bhagatnutrition.in/cdn/shop/files/ChatGPT_Image_Sep_20_2026_07_08_21_PM.png?v=1789911520&width=600',
   },
   {
     id: 'collagen',
     name: 'COLLAGEN',
-    image: '/images/categories/collagen.webp',
+    image: 'https://bhagatnutrition.in/cdn/shop/files/ChatGPT_Image_Sep_20_2026_07_14_16_PM.png?v=1789911878&width=600',
+  },
+  {
+    id: 'peanut-butter',
+    name: 'PEANUT BUTTER',
+    image: 'https://bhagatnutrition.in/cdn/shop/files/ChatGPT_Image_Sep_20_2026_07_15_30_PM.png?v=1789911948&width=600',
   },
 ];
 
