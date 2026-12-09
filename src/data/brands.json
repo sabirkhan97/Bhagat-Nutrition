@@ -1,0 +1,98 @@
+[
+  {
+    "id": "bull-nutrition",
+    "slug": "bull-nutrition",
+    "name": "Bull Nutrition",
+    "tagline": "Built for big goals",
+    "logoText": "BULL",
+    "description": "Sports nutrition for serious training routines."
+  },
+  {
+    "id": "applied-nutrition",
+    "slug": "applied-nutrition",
+    "name": "Applied Nutrition",
+    "tagline": "Nutrition with purpose",
+    "logoText": "APPLIED",
+    "description": "A broad range of sports nutrition and wellness supplements."
+  },
+  {
+    "id": "trueforma",
+    "slug": "trueforma",
+    "name": "Trueforma",
+    "tagline": "Nutrition with innovation",
+    "logoText": "TRUEFORMA",
+    "description": "Protein and performance nutrition products."
+  },
+  {
+    "id": "optimum-nutrition",
+    "slug": "optimum-nutrition",
+    "name": "Optimum Nutrition",
+    "tagline": "Performance essentials",
+    "logoText": "ON",
+    "description": "A globally recognised sports nutrition brand."
+  },
+  {
+    "id": "muscleblaze",
+    "slug": "muscleblaze",
+    "name": "MuscleBlaze",
+    "tagline": "Fuel your ambition",
+    "logoText": "MB",
+    "description": "Sports nutrition products for strength and fitness."
+  },
+  {
+    "id": "weider",
+    "slug": "weider",
+    "name": "Weider",
+    "tagline": "Performance heritage",
+    "logoText": "WEIDER",
+    "description": "Sports nutrition and performance products."
+  },
+  {
+    "id": "gat-sport",
+    "slug": "gat-sport",
+    "name": "GAT Sport",
+    "tagline": "Go all in",
+    "logoText": "GAT",
+    "description": "Performance-focused sports nutrition."
+  },
+  {
+    "id": "alpino",
+    "slug": "alpino",
+    "name": "Alpino",
+    "tagline": "Better everyday fuel",
+    "logoText": "ALPINO",
+    "description": "Nut and protein-forward everyday foods."
+  },
+  {
+    "id": "atom",
+    "slug": "atom",
+    "name": "AS-IT-IS ATOM",
+    "tagline": "Simple nutrition",
+    "logoText": "ATOM",
+    "description": "Straightforward sports nutrition essentials."
+  },
+  {
+    "id": "labrada",
+    "slug": "labrada",
+    "name": "Labrada",
+    "tagline": "Quality nutrition",
+    "logoText": "LABRADA",
+    "description": "Sports nutrition and wellness products."
+  },
+  {
+    "id": "dymatize",
+    "slug": "dymatize",
+    "name": "Dymatize",
+    "tagline": "Train with intent",
+    "logoText": "DYMATIZE",
+    "description": "Protein and performance nutrition products."
+  },
+  {
+    "id": "muscletech",
+    "slug": "muscletech",
+    "name": "MuscleTech",
+    "tagline": "Science-driven performance",
+    "logoText": "MUSCLETECH",
+    "description": "Sports nutrition products focused on training and performance."
+  }
+]

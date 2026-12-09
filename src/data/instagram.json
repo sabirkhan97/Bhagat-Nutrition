@@ -1,0 +1,28 @@
+
+{
+  "heading": "CHECK OUT OUR INSTAGRAM!",
+  "subtitle": "REAL PEOPLE. REAL PRODUCTS. REAL RESULTS.",
+  "instagramUrl": "https://www.instagram.com/bhagatnutrition_/",
+  "posts": [
+    {
+      "id": 1,
+      "title": "Product Review",
+      "url": "https://www.instagram.com/reel/Da5Kv3eyqPC/?hvrq=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+    },
+    {
+      "id": 2,
+      "title": "Protein Review",
+      "url": "https://www.instagram.com/reel/DTPJ713k1TI/?jplx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+    },
+    {
+      "id": 3,
+      "title": "Customer Experience",
+      "url": "https://www.instagram.com/reel/Dghmf4mJtCG/?bqrl=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+    },
+    {
+      "id": 4,
+      "title": "Official Distributor",
+      "url": "https://www.instagram.com/reel/DgWx0Nvp91y/?bqrl=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+    }
+  ]
+}

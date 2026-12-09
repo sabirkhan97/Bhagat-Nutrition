@@ -1,0 +1,488 @@
+
+/* ==========================================
+   BHAGAT NUTRITION - RESPONSIVE INSTAGRAM
+========================================== */
+
+.instagram-section {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  padding: 75px 0 65px;
+  background: #050505;
+  color: #fff;
+}
+
+.instagram-container {
+  width: min(1440px, calc(100% - 64px));
+  margin: 0 auto;
+}
+
+/* HEADING */
+
+.instagram-heading {
+  margin-bottom: 42px;
+  text-align: center;
+}
+
+.instagram-eyebrow {
+  display: block;
+  margin-bottom: 12px;
+  color: #ed101b;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: .22em;
+}
+
+.instagram-heading h2 {
+  margin: 0;
+  color: #fff;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(34px, 4vw, 52px);
+  font-weight: 900;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.instagram-heading p {
+  margin: 13px 0 0;
+  color: #929292;
+  font-size: 12px;
+  line-height: 1.6;
+  letter-spacing: .06em;
+}
+
+.instagram-heading-line {
+  display: block;
+  width: 48px;
+  height: 3px;
+  margin: 19px auto 0;
+  border-radius: 10px;
+  background: #ed101b;
+}
+
+/* RESPONSIVE GRID */
+
+.instagram-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: start;
+  gap: 20px;
+}
+
+/* POST CARD */
+
+.instagram-card {
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+
+  border: 1px solid #242424;
+  border-radius: 12px;
+  background: #101010;
+
+  transition:
+    transform .3s ease,
+    border-color .3s ease,
+    box-shadow .3s ease;
+}
+
+.instagram-card:hover {
+  transform: translateY(-5px);
+  border-color: #ed101b;
+  box-shadow: 0 12px 30px rgba(237,16,27,.13);
+}
+
+/* INSTAGRAM EMBED CONTAINER */
+
+.instagram-embed-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+
+  background: #101010;
+}
+
+/* OFFICIAL INSTAGRAM BLOCKQUOTE */
+
+.instagram-embed-wrapper blockquote.instagram-media {
+  display: block !important;
+
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  border: 0 !important;
+  border-radius: 0 !important;
+
+  background: #101010 !important;
+}
+
+/* INSTAGRAM INJECTED IFRAME */
+
+.instagram-embed-wrapper iframe {
+  display: block !important;
+
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+
+  border: 0 !important;
+}
+
+/* POST LINK */
+
+.instagram-open-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  min-height: 45px;
+  padding: 10px;
+
+  background: #101010;
+  color: #ddd;
+
+  font-size: 11px;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+
+  transition:
+    color .25s ease,
+    background .25s ease;
+}
+
+.instagram-open-link:hover {
+  color: #fff;
+  background: #ed101b;
+}
+
+/* FOLLOW BUTTON */
+
+.instagram-follow-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 38px;
+}
+
+.instagram-follow-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+
+  min-height: 49px;
+  padding: 12px 23px;
+
+  border: 1px solid #292929;
+  border-radius: 9px;
+
+  background: #111;
+  color: #fff;
+
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .06em;
+  text-decoration: none;
+
+  transition: all .3s ease;
+}
+
+.instagram-follow-button:hover {
+  border-color: #ed101b;
+  background: #ed101b;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(237,16,27,.2);
+}
+
+/* ==========================================
+   LAPTOP - 3 COLUMNS
+========================================== */
+
+@media (max-width: 1439px) {
+  .instagram-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+}
+
+/* ==========================================
+   TABLET - 2 COLUMNS
+========================================== */
+
+@media (max-width: 1050px) {
+  .instagram-container {
+    width: calc(100% - 44px);
+  }
+
+  .instagram-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .instagram-section {
+    padding: 65px 0;
+  }
+}
+
+/* ==========================================
+   MOBILE - 1 COLUMN
+========================================== */
+
+@media (max-width: 600px) {
+  .instagram-section {
+    padding: 52px 0 48px;
+  }
+
+  .instagram-container {
+    width: calc(100% - 28px);
+  }
+
+  .instagram-heading {
+    margin-bottom: 28px;
+  }
+
+  .instagram-heading h2 {
+    font-size: 35px;
+  }
+
+  .instagram-heading p {
+    max-width: 290px;
+    margin: 12px auto 0;
+    font-size: 10px;
+  }
+
+  .instagram-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+    justify-items: center;
+  }
+
+  .instagram-card {
+    width: 100%;
+    max-width: 420px;
+    border-radius: 12px;
+  }
+
+  .instagram-open-link {
+    min-height: 43px;
+    font-size: 10px;
+  }
+
+  .instagram-follow-wrapper {
+    margin-top: 27px;
+  }
+
+  .instagram-follow-button {
+    width: 100%;
+    max-width: 420px;
+    min-height: 48px;
+    padding: 12px 10px;
+    font-size: 10px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 360px) {
+  .instagram-container {
+    width: calc(100% - 20px);
+  }
+
+  .instagram-heading h2 {
+    font-size: 30px;
+  }
+
+  .instagram-grid {
+    gap: 16px;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .instagram-card,
+  .instagram-open-link,
+  .instagram-follow-button {
+    transition: none !important;
+  }
+}
+
+/* ============================================
+   MOBILE INSTAGRAM SWIPE CAROUSEL
+============================================ */
+
+/* Hidden on desktop and tablet */
+.instagram-mobile-hint {
+  display: none;
+}
+
+@media (max-width: 600px) {
+
+  .instagram-section {
+    padding: 52px 0 48px;
+  }
+
+  .instagram-container {
+    width: calc(100% - 24px);
+  }
+
+  .instagram-heading {
+    margin-bottom: 28px;
+  }
+
+  .instagram-heading h2 {
+    font-size: clamp(29px, 8vw, 35px);
+  }
+
+  .instagram-heading p {
+    font-size: 10px;
+  }
+
+  /* SWIPE INDICATOR */
+  .instagram-mobile-hint {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin: -8px 3px 13px;
+
+    color: #999;
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: .15em;
+  }
+
+  .swipe-arrow {
+    color: #ed101b;
+    font-size: 19px;
+    animation: swipeNudge 1.4s ease-in-out infinite;
+  }
+
+  @keyframes swipeNudge {
+    0%, 100% {
+      transform: translateX(0);
+    }
+
+    50% {
+      transform: translateX(7px);
+    }
+  }
+
+  /* HORIZONTAL CAROUSEL */
+  .instagram-grid {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: stretch;
+
+    width: 100%;
+    gap: 14px;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    padding: 0 12% 12px 0;
+    margin: 0;
+
+    scroll-snap-type: x mandatory;
+    scroll-padding-left: 0;
+    scroll-behavior: smooth;
+
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+
+    scrollbar-width: none;
+    touch-action: pan-x pan-y;
+  }
+
+  .instagram-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* SINGLE SLIDE */
+  .instagram-card {
+    flex: 0 0 88%;
+    width: 88%;
+    max-width: 390px;
+    min-width: 0;
+
+    margin: 0;
+
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+
+    border-radius: 12px;
+  }
+
+  .instagram-card:hover {
+    transform: none;
+  }
+
+  /* EMBED MUST STAY INSIDE THE CARD */
+  .instagram-embed-wrapper {
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+  }
+
+  .instagram-embed-wrapper blockquote.instagram-media {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+  }
+
+  .instagram-embed-wrapper iframe {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  .instagram-open-link {
+    min-height: 43px;
+    font-size: 10px;
+  }
+
+  /* FOLLOW BUTTON */
+  .instagram-follow-wrapper {
+    margin-top: 25px;
+  }
+
+  .instagram-follow-button {
+    width: 100%;
+    max-width: 390px;
+    min-height: 48px;
+    font-size: 10px;
+  }
+}
+
+/* EXTRA SMALL PHONES */
+@media (max-width: 360px) {
+  .instagram-card {
+    flex-basis: 91%;
+    width: 91%;
+  }
+
+  .instagram-grid {
+    gap: 11px;
+  }
+}
+
+/* REDUCED MOTION */
+@media (prefers-reduced-motion: reduce) {
+  .swipe-arrow {
+    animation: none;
+  }
+
+  .instagram-grid {
+    scroll-behavior: auto;
+  }
+}

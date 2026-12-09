@@ -1,0 +1,279 @@
+{
+  "goals": [
+    {
+      "id": "build-muscle",
+      "slug": "build-muscle",
+      "name": "Build Muscle",
+      "eyebrow": "SIZE & STRENGTH",
+      "description": "Protein, creatine and bulking essentials for your strength routine.",
+      "icon": "dumbbell",
+      "image": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=1100&q=85"
+    },
+    {
+      "id": "lose-fat",
+      "slug": "lose-fat",
+      "name": "Lose Fat",
+      "eyebrow": "LEAN & FOCUSED",
+      "description": "Explore options that fit a balanced nutrition and training plan.",
+      "icon": "flame",
+      "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1100&q=85"
+    },
+    {
+      "id": "improve-workout",
+      "slug": "improve-workout",
+      "name": "Improve Workout",
+      "eyebrow": "TRAIN HARDER",
+      "description": "Training-day essentials for a consistent workout ritual.",
+      "icon": "zap",
+      "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1100&q=85"
+    },
+    {
+      "id": "health-wellness",
+      "slug": "health-wellness",
+      "name": "Health & Wellness",
+      "eyebrow": "EVERYDAY SUPPORT",
+      "description": "Build a simple routine with wellness and daily essentials.",
+      "icon": "heart-pulse",
+      "image": "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1100&q=85"
+    },
+    {
+      "id": "improve-sport",
+      "slug": "improve-sport",
+      "name": "Improve Sport",
+      "eyebrow": "PERFORMANCE",
+      "description": "Browse nutrition picks for your sport and activity routine.",
+      "icon": "activity",
+      "image": "https://images.unsplash.com/photo-1517963628607-235ccdd5476c?auto=format&fit=crop&w=1100&q=85"
+    },
+    {
+      "id": "increase-energy",
+      "slug": "increase-energy",
+      "name": "Increase Energy",
+      "eyebrow": "GET MOVING",
+      "description": "Convenient options for busy days and active lifestyles.",
+      "icon": "battery-charging",
+      "image": "https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=1100&q=85"
+    }
+  ],
+  "heroSlides": [
+    {
+      "eyebrow": "FUEL YOUR NEXT LEVEL",
+      "title": "BUILT FOR THE DAYS\nYOU DON'T BACK DOWN.",
+      "description": "Trusted sports nutrition. Straight-up choices. No shortcuts to the work.",
+      "cta": "SHOP BESTSELLERS",
+      "href": "/shop",
+      "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=2000&q=90",
+      "accent": "TRAIN HARD. RECOVER SMART.",
+      "productImage": "src/images/Pure Russian Isolate Protein Tub.png"
+
+    },
+    {
+      "eyebrow": "THE EVERYDAY ESSENTIAL",
+      "title": "MAKE EVERY\nREP COUNT.",
+      "description": "Discover protein, creatine and training essentials selected around your goals.",
+      "cta": "EXPLORE CREATINE",
+      "href": "/category/creatine",
+      "image": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=2000&q=90",
+      "accent": "CONSISTENCY WINS.",
+      "productImage": "src/images/a_clean_product_cutout_on_transparent_background.png"
+
+    },
+    {
+      "eyebrow": "REAL BRANDS. REAL CHOICE.",
+      "title": "YOUR STACK.\nYOUR STANDARD.",
+      "description": "Shop trusted brands and find nutrition that fits your routine.",
+      "cta": "SHOP ALL PRODUCTS",
+      "href": "/shop",
+      "image": "https://images.unsplash.com/photo-1579758629938-03607ccdbaba?auto=format&fit=crop&w=2000&q=90",
+      "accent": "AUTHENTICITY MATTERS.",
+      "productImage": "src/images/one_protein_transparent_cutout.png"
+
+    }
+  ],
+  "benefits": [
+    {
+      "icon": "shield-check",
+      "title": "AUTHENTIC PRODUCTS",
+      "description": "Shop from a curated range of trusted sports nutrition brands."
+    },
+    {
+      "icon": "truck",
+      "title": "SAFE DELIVERY",
+      "description": "Careful packing and clear order details from checkout to doorstep."
+    },
+    {
+      "icon": "message-circle",
+      "title": "HUMAN SUPPORT",
+      "description": "Get help choosing products and finding the right product information."
+    },
+    {
+      "icon": "badge-indian-rupee",
+      "title": "CLEAR PRICING",
+      "description": "Straightforward product pricing with no surprise add-ons at checkout."
+    },
+    {
+      "icon": "store",
+      "title": "VISIT OUR STORE",
+      "description": "Shop online or visit our Gurugram store for in-person assistance."
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Sample customer 01",
+      "initials": "S1",
+      "role": "Replace with approved review",
+      "rating": 0,
+      "quote": "Add a genuine customer review here after obtaining permission to publish it."
+    },
+    {
+      "name": "Sample customer 02",
+      "initials": "S2",
+      "role": "Replace with approved review",
+      "rating": 0,
+      "quote": "Use this space for a specific, permissioned customer experience. Keep the wording authentic."
+    },
+    {
+      "name": "Sample customer 03",
+      "initials": "S3",
+      "role": "Replace with approved review",
+      "rating": 0,
+      "quote": "Replace this placeholder with verified feedback about the shopping or support experience."
+    },
+    {
+      "name": "Sample customer 04",
+      "initials": "S4",
+      "role": "Replace with approved review",
+      "rating": 0,
+      "quote": "Add a real review only after confirming the customer has agreed to share it."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Are the products sold by Bhagat Nutrition authentic?",
+      "answer": "Bhagat Nutrition focuses on products from recognised brands and trusted supply channels. Check the seal, batch and authenticity details on your product packaging, and contact the team if anything looks unusual."
+    },
+    {
+      "question": "How do I choose the right supplement for my goal?",
+      "answer": "Start with your goal, current diet and training routine. Use the Shop by Goal and category filters to explore options, read each product label carefully, and ask a qualified professional for personalised advice."
+    },
+    {
+      "question": "How do I place an order?",
+      "answer": "Add products to your bag, review your quantities, then complete the checkout form with your mobile number and full delivery address. This demo storefront records the order payload in the browser console instead of sending it to a live backend."
+    },
+    {
+      "question": "Which address details are required at checkout?",
+      "answer": "Please provide your full name, 10-digit mobile number, house or flat number, street or locality, city, state and 6-digit PIN code. These fields are required so a future delivery integration has a complete address."
+    },
+    {
+      "question": "Can I change or cancel an order after placing it?",
+      "answer": "For this front-end prototype, order submission is a mock action. A live store should connect this step to an admin order system and publish its cancellation and return policy before launch."
+    },
+    {
+      "question": "How can I contact Bhagat Nutrition?",
+      "answer": "Use the Contact page or the WhatsApp support button. The WhatsApp number is stored in site.json so the store owner can replace the demo number before launch."
+    }
+  ],
+  "videos": [
+    {
+      "title": "Build a better training routine",
+      "category": "TRAINING",
+      "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=85",
+      "search": "strength training basics workout routine"
+    },
+    {
+      "title": "Understand your protein options",
+      "category": "NUTRITION",
+      "image": "https://images.unsplash.com/photo-1593095948071-474c5cc2989d?auto=format&fit=crop&w=900&q=85",
+      "search": "whey protein types isolate concentrate explained"
+    },
+    {
+      "title": "Creatine: the basics",
+      "category": "EDUCATION",
+      "image": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=900&q=85",
+      "search": "creatine monohydrate basics fitness education"
+    }
+  ],
+  "storySlides": [
+    {
+      "eyebrow": "OUR STORY / 01",
+      "title": "NUTRITION BUILT AROUND YOUR GOALS.",
+      "body": "Bhagat Nutrition is built around a simple idea: better nutrition should be easier to understand, easier to access, and easier to trust.",
+      "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&q=85"
+    },
+    {
+      "eyebrow": "OUR MISSION / 02",
+      "title": "BETTER CHOICES. STRONGER ROUTINES.",
+      "body": "We bring together sports nutrition and wellness products from trusted brands so you can shop with clarity and stay focused on your fitness goals.",
+      "image": "https://images.unsplash.com/photo-1517963628607-235ccdd5476c?auto=format&fit=crop&w=1200&q=85"
+    },
+    {
+      "eyebrow": "OUR VALUES / 03",
+      "title": "AUTHENTICITY. QUALITY. CLARITY.",
+      "body": "We aim to keep product choices, information and the buying experience simple, dependable and easy to understand.",
+      "image": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=1200&q=85"
+    }
+  ],
+  "about": {
+    "heroEyebrow": "WHO WE ARE / BHAGAT NUTRITION",
+    "heroTitle": "NOT JUST A STORE.\nPART OF YOUR ROUTINE.",
+    "heroDescription": "Nutrition built around your goals. Better choices start with knowing what goes into your stack.",
+    "introEyebrow": "OUR STORY",
+    "introTitle": "NUTRITION BUILT AROUND YOUR GOALS.",
+    "introParagraphs": [
+      "Bhagat Nutrition is built around a simple idea: better nutrition should be easier to understand, easier to access, and easier to trust. We bring together sports nutrition and wellness products from trusted brands so you can shop with clarity and stay focused on your fitness goals.",
+      "Whether you are starting out, refining your training stack or choosing everyday wellness essentials, the goal is to make the next decision feel a little clearer."
+    ],
+    "stats": [
+      {
+        "number": "01",
+        "title": "AUTHENTICITY",
+        "detail": "FIRST"
+      },
+      {
+        "number": "02",
+        "title": "CHOICE FOR",
+        "detail": "YOUR GOALS"
+      },
+      {
+        "number": "03",
+        "title": "BUILT ON",
+        "detail": "CONSISTENCY"
+      }
+    ],
+    "missionEyebrow": "OUR MISSION",
+    "missionTitle": "MAKE GENUINE SPORTS NUTRITION\nACCESSIBLE, RELIABLE & AFFORDABLE.",
+    "missionDescription": "Better results start with better-informed choices. We want every customer to feel confident about exploring products and asking questions.",
+    "valuesEyebrow": "WHAT WE STAND FOR",
+    "valuesTitle": "THE BHAGAT STANDARD.",
+    "valuesDescription": "The principles behind how we select products, communicate and build the experience.",
+    "values": [
+      {
+        "number": "01",
+        "icon": "shield",
+        "title": "AUTHENTICITY",
+        "body": "We put genuine-product confidence at the centre of the shopping experience."
+      },
+      {
+        "number": "02",
+        "icon": "sparkles",
+        "title": "QUALITY",
+        "body": "We focus on products selected from recognised brands with product integrity in mind."
+      },
+      {
+        "number": "03",
+        "icon": "compass",
+        "title": "CLARITY",
+        "body": "Product choices and information should be simple, useful and easy to understand."
+      },
+      {
+        "number": "04",
+        "icon": "handshake",
+        "title": "CONSISTENCY",
+        "body": "We want to build a dependable experience that supports customers along the way."
+      }
+    ],
+    "visitEyebrow": "COME SAY HELLO",
+    "visitTitle": "FIND US IN GURUGRAM.",
+    "visitDescription": "Prefer an in-person conversation? Visit the store and speak with the team."
+  }
+}

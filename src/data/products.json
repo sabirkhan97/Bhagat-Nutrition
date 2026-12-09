@@ -1,0 +1,614 @@
+[
+  {
+    "id": "trueforma-prebiotic-whey",
+    "slug": "trueforma-prebiotic-whey-1kg",
+    "name": "Trueforma 100% Whey Protein with Prebiotics & Enzymes",
+    "brandId": "trueforma",
+    "categoryId": "whey-protein",
+    "price": 2799,
+    "compareAtPrice": 4950,
+    "rating": 0,
+    "reviewCount": 0,
+    "weight": "1 kg",
+    "badge": "Featured",
+    "featured": true,
+    "newArrival": true,
+    "stock": true,
+    "tags": [
+      "whey protein",
+      "prebiotic",
+      "FOS",
+      "digestive enzyme",
+      "protein blend"
+    ],
+    "goalIds": [
+      "build-muscle",
+      "improve-workout"
+    ],
+    "description": "A whey protein blend with prebiotic ingredients and a digestive-enzyme blend. Check the product label for the complete ingredient list, serving details and allergen information.",
+    "highlights": [
+      "Whey concentrate and isolate blend",
+      "Includes prebiotic FOS",
+      "Includes a digestive-enzyme blend",
+      "Multiple flavour options"
+    ],
+    "flavors": [
+      "Summer Divine",
+      "Chocolate Caramel",
+      "Chocolate Milkshake"
+    ],
+    "sizes": [
+      "1 kg"
+    ],
+    "image": "https://trueforma.in/cdn/shop/files/Prebiotic_cafe_mocha_47c9b483-5cdc-4f51-850a-59e5cbc845af.jpg?v=1752736215",
+    "imageHover": "https://trueforma.in/cdn/shop/files/BACKside_jpg.jpg?v=1775562565&width=1200",
+    "images": [
+      "https://trueforma.in/cdn/shop/files/Prebiotic_cafe_mocha_47c9b483-5cdc-4f51-850a-59e5cbc845af.jpg?v=1752736215",
+      "https://trueforma.in/cdn/shop/files/BACKside_jpg.jpg?v=1775562565&width=1200"
+    ]
+  },
+  {
+    "id": "bull-3xl-gainer",
+    "slug": "bull-3xl-gainer",
+    "name": "Bull Nutrition 3XL Gainer 90 Servings",
+    "brandId": "bull-nutrition",
+    "categoryId": "mass-gainer",
+    "price": 2799,
+    "compareAtPrice": 3499,
+    "rating": 0,
+    "reviewCount": 0,
+    "weight": "2.7 kg",
+    "badge": "Bestseller",
+    "featured": true,
+    "newArrival": false,
+    "stock": true,
+    "tags": [
+      "bulking",
+      "high calorie",
+      "muscle gain"
+    ],
+    "goalIds": [
+      "build-muscle",
+      "increase-energy"
+    ],
+    "description": "A high-calorie mass gainer option designed for people building a consistent bulking routine.",
+    "highlights": [
+      "90 servings",
+      "High-calorie formula",
+      "Convenient post-workout option"
+    ],
+    "flavors": [
+      "Rich Chocolate",
+      "Vanilla Cream"
+    ],
+    "sizes": [
+      "2.7 kg",
+      "4.5 kg"
+    ],
+    "image": "https://bhagatnutrition.in/cdn/shop/files/ChatGPTImageSep5_2026_12_13_40PM.png?v=1789402873&width=3840",
+    "imageHover": "https://bhagatnutrition.in/cdn/shop/files/ChatGPT_Image_Sep_20_2026_07_54_00_PM.png?v=1789914317&width=3840",
+    "images": [
+      "https://bhagatnutrition.in/cdn/shop/files/ChatGPTImageSep5_2026_12_13_40PM.png?v=1789402873&width=3840",
+      "https://bhagatnutrition.in/cdn/shop/files/ChatGPT_Image_Sep_20_2026_07_54_00_PM.png?v=1789914317&width=3840"
+    ]
+  },
+  {
+    "id": "bull-russian-isolate",
+    "slug": "bull-russian-isolate",
+    "name": "Bull Nutrition Russian Isolate Protein",
+    "brandId": "bull-nutrition",
+    "categoryId": "isolate-protein",
+    "price": 4999,
+    "compareAtPrice": 7000,
+    "rating": 0,
+    "reviewCount": 0,
+    "weight": "2.3 kg",
+    "badge": "Popular",
+    "featured": true,
+    "newArrival": true,
+    "stock": true,
+    "tags": [
+      "whey isolate",
+      "protein",
+      "recovery"
+    ],
+    "goalIds": [
+      "build-muscle",
+      "improve-sport",
+      "lose-fat"
+    ],
+    "description": "Premium whey isolate option for convenient daily protein intake and active training routines.",
+    "highlights": [
+      "27g protein per serving as listed on pack",
+      "Vanilla Cream flavour",
+      "2.3 kg pack"
+    ],
+    "flavors": [
+      "Vanilla Cream"
+    ],
+    "sizes": [
+      "2.3 kg"
+    ],
+    "image": "https://bhagatnutrition.in/cdn/shop/files/ChatGPT_Image_Sep_20_2026_07_54_00_PM.png?v=1789914317&width=3840",
+    "imageHover": "https://bhagatnutrition.in/cdn/shop/files/ChatGPTImageSep5_2026_12_13_40PM.png?v=1789402873&width=3840",
+    "images": [
+      "https://bhagatnutrition.in/cdn/shop/files/ChatGPT_Image_Sep_20_2026_07_54_00_PM.png?v=1789914317&width=3840",
+      "https://bhagatnutrition.in/cdn/shop/files/ChatGPTImageSep5_2026_12_13_40PM.png?v=1789402873&width=3840"
+    ]
+  },
+  {
+    "id": "on-creatine-250g",
+    "slug": "on-micronized-creatine-250g",
+    "name": "Optimum Nutrition Micronized Creatine Powder",
+    "brandId": "optimum-nutrition",
+    "categoryId": "creatine",
+    "price": 799,
+    "compareAtPrice": 999,
+    "rating": 0,
+    "reviewCount": 0,
+    "weight": "250 g",
+    "badge": "Top rated",
+    "featured": true,
+    "newArrival": false,
+    "stock": true,
+    "tags": [
+      "creatine",
+      "strength",
+      "training"
+    ],
+    "goalIds": [
+      "build-muscle",
+      "improve-workout",
+      "improve-sport"
+    ],
+    "description": "Micronized creatine powder for customers looking to add a simple creatine product to their training stack.",
+    "highlights": [
+      "250 g pack",
+      "Micronized powder",
+      "Easy to add to your routine"
+    ],
+    "flavors": [
+      "Unflavoured"
+    ],
+    "sizes": [
+      "250 g"
+    ],
+    "image": "https://bhagatnutrition.in/cdn/shop/files/pixelcut-export_-_2026-05-28T155805.038.webp?v=1789405791&width=3840",
+    "imageHover": "https://bhagatnutrition.in/cdn/shop/files/pixelcut-export_-_2026-05-28T155805.038.webp?v=1789405791&width=3840",
+    "images": [
+      "https://bhagatnutrition.in/cdn/shop/files/pixelcut-export_-_2026-05-28T155805.038.webp?v=1789405791&width=3840"
+    ]
+  },
+  {
+    "id": "mb-creatine-creamp",
+    "slug": "muscleblaze-creatine-creamp-320g",
+    "name": "MuscleBlaze Creatine Monohydrate CreAMP",
+    "brandId": "muscleblaze",
+    "categoryId": "creatine",
+    "price": 749,
+    "compareAtPrice": 999,
+    "rating": 0,
+    "reviewCount": 0,
+    "weight": "320 g",
+    "badge": "Value pick",
+    "featured": true,
+    "newArrival": false,
+    "stock": true,
+    "tags": [
+      "creatine",
+      "strength",
+      "gym"
+    ],
+    "goalIds": [
+      "build-muscle",
+      "improve-workout"
+    ],
+    "description": "Creatine monohydrate product for strength-training routines.",
+    "highlights": [
+      "320 g pack",
+      "Creatine monohydrate",
+      "Trustified certified listing"
+    ],
+    "flavors": [
+      "Unflavoured"
+    ],
+    "sizes": [
+      "320 g"
+    ],
+    "image": "https://bhagatnutrition.in/cdn/shop/files/pixelcut-export_-_2025-08-18T203659.904.webp?v=1789406286&width=3840",
+    "imageHover": "https://bhagatnutrition.in/cdn/shop/files/pixelcut-export_-_2025-08-18T203659.904.webp?v=1789406286&width=3840",
+    "images": [
+      "https://bhagatnutrition.in/cdn/shop/files/pixelcut-export_-_2025-08-18T203659.904.webp?v=1789406286&width=3840"
+    ]
+  },
+  {
+    "id": "applied-glutamine",
+    "slug": "applied-nutrition-l-glutamine-250g",
+    "name": "Applied Nutrition L-Glutamine",
+    "brandId": "applied-nutrition",
+    "categoryId": "glutamine",
+    "price": 1499,
+    "compareAtPrice": 1799,
+    "rating": 0,
+    "reviewCount": 0,
+    "weight": "250 g",
+    "badge": "Daily essential",
+    "featured": true,
+    "newArrival": false,
+    "stock": true,
+    "tags": [
+      "glutamine",
+      "amino acid",
+      "recovery"
+    ],
+    "goalIds": [
+      "build-muscle",
+      "improve-sport",
+      "health-wellness"
+    ],
+    "description": "A glutamine powder option for athletes and active people building a consistent nutrition routine.",
+    "highlights": [
+      "250 g pack",
+      "Powder format",
+      "Easy to mix"
+    ],
+    "flavors": [
+      "Unflavoured"
+    ],
+    "sizes": [
+      "250 g"
+    ],
+    "image": "https://bhagatnutrition.in/cdn/shop/files/pixelcut-export_-_2026-07-16T204918.453_1.webp?v=1789289223&width=3840",
+    "imageHover": "https://bhagatnutrition.in/cdn/shop/files/pixelcut-export_-_2026-07-16T204918.453_1.webp?v=1789289223&width=3840",
+    "images": [
+      "https://bhagatnutrition.in/cdn/shop/files/pixelcut-export_-_2026-07-16T204918.453_1.webp?v=1789289223&width=3840"
+    ]
+  },
+  {
+    "id": "alpino-protein-oats",
+    "slug": "alpino-high-protein-oats-dark-chocolate",
+    "name": "Alpino 27% High Protein Oats — Dark Chocolate",
+    "brandId": "alpino",
+    "categoryId": "oats",
+    "price": 849,
+    "compareAtPrice": 999,
+    "rating": 0,
+    "reviewCount": 0,
+    "weight": "2 kg",
+    "badge": "New arrival",
+    "featured": false,
+    "newArrival": true,
+    "stock": true,
+    "tags": [
+      "oats",
+      "protein food",
+      "breakfast"
+    ],
+    "goalIds": [
+      "build-muscle",
+      "health-wellness",
+      "increase-energy"
+    ],
+    "description": "Protein-forward oats for a practical breakfast or snack option.",
+    "highlights": [
+      "27% protein as named on pack",
+      "Dark Chocolate",
+      "2 kg pack"
+    ],
+    "flavors": [
+      "Dark Chocolate"
+    ],
+    "sizes": [
+      "2 kg"
+    ],
+    "image": "https://images.unsplash.com/photo-1517673132405-a56a62b18caf?auto=format&fit=crop&w=900&q=85",
+    "imageHover": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=900&q=85",
+    "images": [
+      "https://images.unsplash.com/photo-1517673132405-a56a62b18caf?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "abe-preworkout",
+    "slug": "abe-all-black-everything-pre-workout",
+    "name": "ABE — All Black Everything Pre-Workout",
+    "brandId": "applied-nutrition",
+    "categoryId": "pre-workout",
+    "price": 2199,
+    "compareAtPrice": 2499,
+    "rating": 0,
+    "reviewCount": 0,
+    "weight": "375 g",
+    "badge": "Performance",
+    "featured": false,
+    "newArrival": false,
+    "stock": true,
+    "tags": [
+      "pre workout",
+      "energy",
+      "training"
+    ],
+    "goalIds": [
+      "improve-workout",
+      "increase-energy",
+      "improve-sport"
+    ],
+    "description": "A pre-workout product for customers who like to plan their training stack before the gym.",
+    "highlights": [
+      "375 g pack",
+      "Pre-workout formula",
+      "Check the product label for ingredient and usage details"
+    ],
+    "flavors": [
+      "Fruit flavour"
+    ],
+    "sizes": [
+      "375 g"
+    ],
+    "image": "https://images.unsplash.com/photo-1593095948071-474c5cc2989d?auto=format&fit=crop&w=900&q=85",
+    "imageHover": "https://images.unsplash.com/photo-1579758629938-03607ccdbaba?auto=format&fit=crop&w=900&q=85",
+    "images": [
+      "https://images.unsplash.com/photo-1593095948071-474c5cc2989d?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1579758629938-03607ccdbaba?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "gat-creatine",
+    "slug": "gat-sport-creatine-250g",
+    "name": "GAT Sport Creatine",
+    "brandId": "gat-sport",
+    "categoryId": "creatine",
+    "price": 899,
+    "compareAtPrice": 1099,
+    "rating": 0,
+    "reviewCount": 0,
+    "weight": "250 g",
+    "badge": "Popular",
+    "featured": false,
+    "newArrival": false,
+    "stock": true,
+    "tags": [
+      "creatine",
+      "training",
+      "strength"
+    ],
+    "goalIds": [
+      "build-muscle",
+      "improve-workout"
+    ],
+    "description": "A creatine option for strength and resistance training routines.",
+    "highlights": [
+      "250 g pack",
+      "Creatine powder",
+      "Check label for directions"
+    ],
+    "flavors": [
+      "Unflavoured"
+    ],
+    "sizes": [
+      "250 g"
+    ],
+    "image": "https://images.unsplash.com/photo-1622484212850-eb596d769edc?auto=format&fit=crop&w=900&q=85",
+    "imageHover": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=900&q=85",
+    "images": [
+      "https://images.unsplash.com/photo-1622484212850-eb596d769edc?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "fish-oil",
+    "slug": "applied-nutrition-omega-3",
+    "name": "Applied Nutrition Omega 3",
+    "brandId": "applied-nutrition",
+    "categoryId": "fish-oil",
+    "price": 1449,
+    "compareAtPrice": 1699,
+    "rating": 0,
+    "reviewCount": 0,
+    "weight": "Softgels",
+    "badge": "Wellness",
+    "featured": false,
+    "newArrival": false,
+    "stock": true,
+    "tags": [
+      "omega 3",
+      "wellness",
+      "daily"
+    ],
+    "goalIds": [
+      "health-wellness",
+      "improve-sport"
+    ],
+    "description": "An omega-3 supplement option for a broader everyday wellness routine.",
+    "highlights": [
+      "Omega-3 supplement",
+      "Convenient softgel format",
+      "Follow label directions"
+    ],
+    "flavors": [
+      "Standard"
+    ],
+    "sizes": [
+      "Standard pack"
+    ],
+    "image": "https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=900&q=85",
+    "imageHover": "https://images.unsplash.com/photo-1607619056574-7b8d3ee536b2?auto=format&fit=crop&w=900&q=85",
+    "images": [
+      "https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1607619056574-7b8d3ee536b2?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "muscle-tech-mass-tech",
+    "slug": "muscletech-mass-tech-extreme-2000",
+    "name": "Muscletech Mass Tech Extreme 2000",
+    "brandId": "muscletech",
+    "categoryId": "mass-gainer",
+    "price": 3599,
+    "compareAtPrice": 3999,
+    "rating": 0,
+    "reviewCount": 0,
+    "weight": "Pack",
+    "badge": "Bulk up",
+    "featured": false,
+    "newArrival": false,
+    "stock": true,
+    "tags": [
+      "mass gainer",
+      "bulking",
+      "protein"
+    ],
+    "goalIds": [
+      "build-muscle",
+      "increase-energy"
+    ],
+    "description": "A mass-gainer option for people looking for convenient calorie intake around training.",
+    "highlights": [
+      "Mass gainer formula",
+      "For bulking routines",
+      "Check label for serving details"
+    ],
+    "flavors": [
+      "Chocolate"
+    ],
+    "sizes": [
+      "Standard pack"
+    ],
+    "image": "https://images.unsplash.com/photo-1593095948071-474c5cc2989d?auto=format&fit=crop&w=900&q=85",
+    "imageHover": "https://images.unsplash.com/photo-1622484212850-eb596d769edc?auto=format&fit=crop&w=900&q=85",
+    "images": [
+      "https://images.unsplash.com/photo-1593095948071-474c5cc2989d?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1622484212850-eb596d769edc?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "applied-multivitamin",
+    "slug": "applied-nutrition-multivitamin-complex",
+    "name": "Applied Nutrition Multivitamin Complex",
+    "brandId": "applied-nutrition",
+    "categoryId": "multivitamin",
+    "price": 1199,
+    "compareAtPrice": 1399,
+    "rating": 0,
+    "reviewCount": 0,
+    "weight": "Tablets",
+    "badge": "Daily support",
+    "featured": false,
+    "newArrival": true,
+    "stock": true,
+    "tags": [
+      "multivitamin",
+      "wellness",
+      "daily"
+    ],
+    "goalIds": [
+      "health-wellness",
+      "improve-sport"
+    ],
+    "description": "A daily multivitamin option for customers building a consistent wellness routine.",
+    "highlights": [
+      "Multivitamin complex",
+      "Tablet format",
+      "Use as directed on label"
+    ],
+    "flavors": [
+      "Standard"
+    ],
+    "sizes": [
+      "Standard pack"
+    ],
+    "image": "https://images.unsplash.com/photo-1607619056574-7b8d3ee536b2?auto=format&fit=crop&w=900&q=85",
+    "imageHover": "https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=900&q=85",
+    "images": [
+      "https://images.unsplash.com/photo-1607619056574-7b8d3ee536b2?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "applied-eaa",
+    "slug": "applied-nutrition-amino-fuel-eaa",
+    "name": "Applied Nutrition Amino Fuel Ultimate EAA",
+    "brandId": "applied-nutrition",
+    "categoryId": "eaa",
+    "price": 2299,
+    "compareAtPrice": 2499,
+    "rating": 0,
+    "reviewCount": 0,
+    "weight": "390 g",
+    "badge": "Training stack",
+    "featured": false,
+    "newArrival": false,
+    "stock": true,
+    "tags": [
+      "eaa",
+      "amino",
+      "workout"
+    ],
+    "goalIds": [
+      "improve-workout",
+      "improve-sport",
+      "build-muscle"
+    ],
+    "description": "An essential amino acid formula for people who include amino products in their training routine.",
+    "highlights": [
+      "390 g pack",
+      "EAA powder",
+      "Check label for usage details"
+    ],
+    "flavors": [
+      "Fruit"
+    ],
+    "sizes": [
+      "390 g"
+    ],
+    "image": "https://images.unsplash.com/photo-1579758629938-03607ccdbaba?auto=format&fit=crop&w=900&q=85",
+    "imageHover": "https://images.unsplash.com/photo-1593095948071-474c5cc2989d?auto=format&fit=crop&w=900&q=85",
+    "images": [
+      "https://images.unsplash.com/photo-1579758629938-03607ccdbaba?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1593095948071-474c5cc2989d?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "applied-collagen",
+    "slug": "applied-nutrition-collagen-tropical-vibes",
+    "name": "Applied Nutrition Collagen with Vitamin C, Hyaluronic Acid & Biotin",
+    "brandId": "applied-nutrition",
+    "categoryId": "collagen",
+    "price": 2249,
+    "rating": 0,
+    "reviewCount": 0,
+    "weight": "30 servings",
+    "badge": "Wellness",
+    "featured": false,
+    "newArrival": true,
+    "stock": true,
+    "tags": [
+      "collagen",
+      "vitamin c",
+      "hyaluronic acid",
+      "biotin",
+      "wellness"
+    ],
+    "goalIds": [
+      "health-wellness"
+    ],
+    "description": "Collagen powder product featuring Vitamin C, Hyaluronic Acid and Biotin. Check the pack label for complete ingredient, serving and allergen information.",
+    "highlights": [
+      "Collagen-based powder",
+      "Includes Vitamin C, Hyaluronic Acid and Biotin",
+      "Tropical Vibes flavour",
+      "30 servings per pack"
+    ],
+    "flavors": [
+      "Tropical Vibes"
+    ],
+    "sizes": [
+      "30 servings"
+    ],
+    "image": "https://appliednutrition.mu/cdn/shop/files/cola1.png?v=1751372995&width=1445",
+    "imageHover": "https://appliednutrition.mu/cdn/shop/files/cola1.png?v=1751372995&width=1445",
+    "images": [
+      "https://appliednutrition.mu/cdn/shop/files/cola1.png?v=1751372995&width=1445"
+    ]
+  }
+]

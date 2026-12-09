@@ -1,0 +1,14 @@
+[
+  { "id": "whey-protein", "slug": "whey-protein", "name": "Whey Protein", "shortName": "Whey", "description": "Everyday protein for strength, repair and recovery.", "icon": "milk", "tone": "red" },
+  { "id": "isolate-protein", "slug": "isolate-protein", "name": "Isolate Protein", "shortName": "Isolate", "description": "Lean protein options for focused nutrition.", "icon": "flask", "tone": "orange" },
+  { "id": "mass-gainer", "slug": "mass-gainer", "name": "Mass Gainer", "shortName": "Gainers", "description": "High-calorie formulas for bulking routines.", "icon": "dumbbell", "tone": "red" },
+  { "id": "creatine", "slug": "creatine", "name": "Creatine", "shortName": "Creatine", "description": "A staple supplement for strength and performance.", "icon": "zap", "tone": "orange" },
+  { "id": "pre-workout", "slug": "pre-workout", "name": "Pre-Workout", "shortName": "Pre-workout", "description": "Pre-training formulas for your workout ritual.", "icon": "flame", "tone": "red" },
+  { "id": "eaa", "slug": "eaa", "name": "EAA & Aminos", "shortName": "EAA", "description": "Amino acid supplements for training routines.", "icon": "activity", "tone": "orange" },
+  { "id": "multivitamin", "slug": "multivitamin", "name": "Multivitamins", "shortName": "Vitamins", "description": "Daily micronutrient support essentials.", "icon": "pill", "tone": "red" },
+  { "id": "fish-oil", "slug": "fish-oil", "name": "Fish Oil", "shortName": "Omega 3", "description": "Omega-3 options for a balanced wellness routine.", "icon": "heart-pulse", "tone": "orange" },
+  { "id": "glutamine", "slug": "glutamine", "name": "Glutamine", "shortName": "Glutamine", "description": "Amino acid support for active lifestyles.", "icon": "activity", "tone": "red" },
+  { "id": "oats", "slug": "oats", "name": "Protein Oats & Foods", "shortName": "Fit foods", "description": "Convenient, protein-forward foods and snacks.", "icon": "wheat", "tone": "orange" },
+  { "id": "fat-burner", "slug": "fat-burner", "name": "Fat Burner", "shortName": "Fat loss", "description": "Products selected for goal-based nutrition routines.", "icon": "flame", "tone": "red" },
+  { "id": "collagen", "slug": "collagen", "name": "Collagen", "shortName": "Collagen", "description": "Collagen-based wellness products.", "icon": "sparkles", "tone": "orange" }
+]
