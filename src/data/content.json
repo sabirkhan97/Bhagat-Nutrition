@@ -55,6 +55,7 @@
       "image": "https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=1100&q=85"
     }
   ],
+
   "heroSlides": [
     {
       "eyebrow": "FUEL YOUR NEXT LEVEL",
@@ -64,8 +65,7 @@
       "href": "/shop",
       "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=2000&q=90",
       "accent": "TRAIN HARD. RECOVER SMART.",
-      "productImage": "public/images/hero/Pure Russian Isolate Protein Tub.png"
-
+      "productImage": "/images/hero/Pure%20Russian%20Isolate%20Protein%20Tub.png"
     },
     {
       "eyebrow": "THE EVERYDAY ESSENTIAL",
@@ -75,8 +75,7 @@
       "href": "/category/creatine",
       "image": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=2000&q=90",
       "accent": "CONSISTENCY WINS.",
-      "productImage": "public/images/hero/one_protein_transparent_cutout.png"
-
+      "productImage": "/images/hero/one_protein_transparent_cutout.png"
     },
     {
       "eyebrow": "REAL BRANDS. REAL CHOICE.",
@@ -86,8 +85,7 @@
       "href": "/shop",
       "image": "https://images.unsplash.com/photo-1579758629938-03607ccdbaba?auto=format&fit=crop&w=2000&q=90",
       "accent": "AUTHENTICITY MATTERS.",
-      "productImage": "public/images/hero/a_clean_product_cutout_on_transparent_background.png"
-
+      "productImage": "/images/hero/a_clean_product_cutout_on_transparent_background.png"
     }
   ],
   "benefits": [
