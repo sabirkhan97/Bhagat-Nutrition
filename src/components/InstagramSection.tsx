@@ -1,5 +1,5 @@
 
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { Instagram, ExternalLink } from 'lucide-react';
 import instagramData from '../data/instagram.json';
 import './InstagramSection.css';
@@ -15,7 +15,30 @@ declare global {
 
 export default function InstagramSection() {
     const { heading, subtitle, instagramUrl, posts } = instagramData;
+const [theme, setTheme] = useState<'light' | 'dark'>(() =>
+  document.documentElement.dataset.theme === 'light'
+    ? 'light'
+    : 'dark'
+);
 
+useEffect(() => {
+  const root = document.documentElement;
+
+  const updateTheme = () => {
+    setTheme(root.dataset.theme === 'light' ? 'light' : 'dark');
+  };
+
+  updateTheme();
+
+  const observer = new MutationObserver(updateTheme);
+
+  observer.observe(root, {
+    attributes: true,
+    attributeFilter: ['data-theme'],
+  });
+
+  return () => observer.disconnect();
+}, []);
     useEffect(() => {
         const processEmbeds = () => {
             window.instgrm?.Embeds.process();
