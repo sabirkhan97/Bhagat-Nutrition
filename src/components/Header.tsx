@@ -19,7 +19,14 @@ import content from '../data/content.json';
 import { useCart } from '../context/CartContext';
 import { ThemeToggle } from './ThemeToggle';
 import { BrandLogo } from './BrandLogo';
-import { products } from '../lib/productUtils';
+
+import {
+  products,
+  getBrandName,
+  getCategoryName,
+} from '../lib/productUtils';
+
+import { formatPrice } from '../lib/format';
 
 export function Header() {
   const [megaOpen, setMegaOpen] = useState(false);
@@ -30,20 +37,28 @@ export function Header() {
   const { count, openCart } = useCart();
   const navigate = useNavigate();
 
+
   const suggestions = useMemo(() => {
     const value = query.trim().toLowerCase();
 
     if (value.length < 2) return [];
 
     return products
-      .filter((product) =>
-        product.name.toLowerCase().includes(value) ||
-        (product.tags ?? []).some((tag) =>
-          tag.toLowerCase().includes(value)
-        )
-      )
-      .slice(0, 5);
+      .filter((product) => {
+        const searchableContent = [
+          product.name,
+          getBrandName(product.brandId),
+          getCategoryName(product.categoryId),
+          ...(product.tags ?? []),
+        ]
+          .join(' ')
+          .toLowerCase();
+
+        return searchableContent.includes(value);
+      })
+      .slice(0, 6);
   }, [query]);
+
 
   const closeMenus = () => {
     setMegaOpen(false);
@@ -131,9 +146,8 @@ export function Header() {
 
           <button
             type="button"
-            className={`mobile-menu-button icon-button ${
-              mobileOpen ? 'is-active' : ''
-            }`}
+            className={`mobile-menu-button icon-button ${mobileOpen ? 'is-active' : ''
+              }`}
             onClick={toggleMobileMenu}
             aria-label={mobileOpen ? 'Close menu' : 'Open menu'}
             aria-expanded={mobileOpen}
@@ -173,9 +187,8 @@ export function Header() {
 
             <button
               type="button"
-              className={`nav-shop-trigger ${
-                megaOpen ? 'active' : ''
-              }`}
+              className={`nav-shop-trigger ${megaOpen ? 'active' : ''
+                }`}
               onMouseEnter={() => setMegaOpen(true)}
               onClick={() => setMegaOpen((value) => !value)}
               aria-expanded={megaOpen}
@@ -328,16 +341,21 @@ export function Header() {
 
         {/* SEARCH PANEL */}
 
+
+        {/* PREMIUM LIVE SEARCH PANEL */}
+
         <AnimatePresence>
           {searchOpen && (
             <motion.div
               className="search-panel"
-              initial={{ opacity: 0, height: 0 }}
-              animate={{ opacity: 1, height: 'auto' }}
-              exit={{ opacity: 0, height: 0 }}
-              transition={{ duration: 0.25 }}
+              initial={{ opacity: 0, y: -12 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -12 }}
+              transition={{ duration: 0.22, ease: 'easeOut' }}
             >
               <div className="container-wide">
+
+                {/* SEARCH FORM */}
 
                 <form
                   onSubmit={submitSearch}
@@ -352,7 +370,19 @@ export function Header() {
                     onChange={(event) =>
                       setQuery(event.target.value)
                     }
+                    aria-label="Search products"
                   />
+
+                  {query && (
+                    <button
+                      type="button"
+                      className="search-clear-button"
+                      onClick={() => setQuery('')}
+                      aria-label="Clear search"
+                    >
+                      <X size={16} />
+                    </button>
+                  )}
 
                   <button type="submit">
                     SEARCH
@@ -361,7 +391,7 @@ export function Header() {
 
                   <button
                     type="button"
-                    className="icon-button"
+                    className="icon-button search-close-button"
                     onClick={() => setSearchOpen(false)}
                     aria-label="Close search"
                   >
@@ -369,25 +399,148 @@ export function Header() {
                   </button>
                 </form>
 
-                {suggestions.length > 0 && (
-                  <div className="search-suggestions">
-                    {suggestions.map((product) => (
-                      <button
-                        type="button"
-                        key={product.id}
-                        onClick={() => {
-                          closeMenus();
-                          navigate(`/product/${product.slug}`);
-                        }}
-                      >
-                        <span>{product.name}</span>
-                        <ArrowRight size={14} />
-                      </button>
-                    ))}
+                {/* LIVE RESULTS */}
+
+                {query.trim().length >= 2 && (
+                  <div className="search-results">
+
+                    {suggestions.length > 0 ? (
+                      <>
+                        <div className="search-results-heading">
+                          <span>PRODUCT MATCHES</span>
+                          <small>
+                            {suggestions.length} RESULTS
+                          </small>
+                        </div>
+
+                        <div className="search-results-grid">
+                          {suggestions.map((product, index) => (
+                            <motion.button
+                              type="button"
+                              key={product.id}
+                              className="search-result-item"
+                              initial={{ opacity: 0, y: 9 }}
+                              animate={{ opacity: 1, y: 0 }}
+                              transition={{
+                                duration: 0.22,
+                                delay: index * 0.035,
+                              }}
+                              onClick={() => {
+                                closeMenus();
+                                setQuery('');
+                                navigate(`/product/${product.slug}`);
+                              }}
+                            >
+
+                              {/* PRODUCT IMAGE */}
+
+                              <div className="search-result-image">
+                                <img
+                                  src={product.image || product.images?.[0]}
+                                  alt={product.name}
+                                  loading="lazy"
+                                  onError={(event) => {
+                                    const image = event.currentTarget;
+                                    const fallback = product.images?.[0];
+
+                                    if (
+                                      fallback &&
+                                      image.dataset.fallback !== 'used' &&
+                                      image.src !== fallback
+                                    ) {
+                                      image.dataset.fallback = 'used';
+                                      image.src = fallback;
+                                    } else {
+                                      image.style.visibility = 'hidden';
+                                    }
+                                  }}
+                                />
+                              </div>
+
+                              {/* PRODUCT INFORMATION */}
+
+                              <div className="search-result-info">
+
+                                <span className="search-result-brand">
+                                  {getBrandName(product.brandId)}
+                                </span>
+
+                                <strong className="search-result-name">
+                                  {product.name}
+                                </strong>
+
+                                <span className="search-result-category">
+                                  {getCategoryName(product.categoryId)}
+                                  {product.weight
+                                    ? ` · ${product.weight}`
+                                    : ''}
+                                </span>
+
+                                <div className="search-result-price">
+                                  <strong>
+                                    {formatPrice(product.price)}
+                                  </strong>
+
+                                  {product.compareAtPrice &&
+                                    product.compareAtPrice > product.price && (
+                                      <del>
+                                        {formatPrice(product.compareAtPrice)}
+                                      </del>
+                                    )}
+                                </div>
+                              </div>
+
+                              {/* OPEN PRODUCT */}
+
+                              <span className="search-result-arrow">
+                                <ArrowRight size={17} />
+                              </span>
+
+                            </motion.button>
+                          ))}
+                        </div>
+
+                        {/* VIEW ALL */}
+
+                        <button
+                          type="button"
+                          className="search-view-all"
+                          onClick={() => {
+                            const value = query.trim();
+                            closeMenus();
+                            navigate(
+                              `/search?q=${encodeURIComponent(value)}`
+                            );
+                          }}
+                        >
+                          VIEW ALL SEARCH RESULTS
+                          <ArrowRight size={15} />
+                        </button>
+                      </>
+                    ) : (
+                      <div className="search-empty">
+                        <Search size={26} />
+                        <strong>NO PRODUCTS FOUND</strong>
+                        <p>
+                          Try another product name, category or brand.
+                        </p>
+
+                        <Link
+                          to="/shop"
+                          onClick={closeMenus}
+                        >
+                          EXPLORE ALL PRODUCTS
+                          <ArrowRight size={14} />
+                        </Link>
+                      </div>
+                    )}
+
                   </div>
                 )}
 
-                {query.length === 0 && (
+                {/* TRENDING SEARCHES */}
+
+                {query.trim().length < 2 && (
                   <div className="trending-searches">
                     <span>POPULAR SEARCHES</span>
 
