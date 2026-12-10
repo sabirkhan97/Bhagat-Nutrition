@@ -4387,3 +4387,12 @@ body.header-menu-open {
     transition: none !important;
   }
 }
+
+/* About page images - show original colours */
+.about-intro-visual img,
+.about-visit-visual img {
+  filter: none !important;
+  -webkit-filter: none !important;
+  opacity: 1 !important;
+  mix-blend-mode: normal !important;
+}
