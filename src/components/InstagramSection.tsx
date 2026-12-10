@@ -15,30 +15,49 @@ declare global {
 
 export default function InstagramSection() {
     const { heading, subtitle, instagramUrl, posts } = instagramData;
-const [theme, setTheme] = useState<'light' | 'dark'>(() =>
-  document.documentElement.dataset.theme === 'light'
-    ? 'light'
-    : 'dark'
-);
+    const [theme, setTheme] = useState<'light' | 'dark'>(() =>
+        document.documentElement.dataset.theme === 'light'
+            ? 'light'
+            : 'dark'
+    );
 
-useEffect(() => {
-  const root = document.documentElement;
+    useEffect(() => {
+        const root = document.documentElement;
 
-  const updateTheme = () => {
-    setTheme(root.dataset.theme === 'light' ? 'light' : 'dark');
-  };
+        const updateTheme = () => {
+            setTheme(root.dataset.theme === 'light' ? 'light' : 'dark');
+        };
 
-  updateTheme();
+        updateTheme();
 
-  const observer = new MutationObserver(updateTheme);
+        const observer = new MutationObserver(updateTheme);
 
-  observer.observe(root, {
-    attributes: true,
-    attributeFilter: ['data-theme'],
-  });
+        observer.observe(root, {
+            attributes: true,
+            attributeFilter: ['data-theme'],
+        });
 
-  return () => observer.disconnect();
-}, []);
+        return () => observer.disconnect();
+    }, []);
+
+    useEffect(() => {
+        const root = document.documentElement;
+
+        const updateTheme = () => {
+            setTheme(root.dataset.theme === 'light' ? 'light' : 'dark');
+        };
+
+        updateTheme();
+
+        const observer = new MutationObserver(updateTheme);
+
+        observer.observe(root, {
+            attributes: true,
+            attributeFilter: ['data-theme'],
+        });
+
+        return () => observer.disconnect();
+    }, []);
     useEffect(() => {
         const processEmbeds = () => {
             window.instgrm?.Embeds.process();
@@ -73,8 +92,11 @@ useEffect(() => {
     }, []);
 
     return (
-        <section className="instagram-section" id="instagram">
-
+        <section
+            className="instagram-section"
+            id="instagram"
+            data-theme={theme}
+        >
             <div className="instagram-container">
 
                 {/* HEADING */}

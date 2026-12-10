@@ -7,7 +7,6 @@ import brands from '../data/brands.json';
 import { products } from '../lib/productUtils';
 import { ProductCard } from '../components/ProductCard';
 import { SectionHeading } from '../components/SectionHeading';
-import { ProductImage } from '../components/ProductImage';
 import { BrandLogo } from '../components/BrandLogo';
 import CategorySection from '../components/CategorySection';
 import InstagramSection from '../components/InstagramSection';
