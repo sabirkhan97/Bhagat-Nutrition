@@ -2314,6 +2314,8 @@ img { display: block; max-width: 100%; }
     display: none;
   }
 
+
+
   /* PRODUCT SIDE */
   .hero-product-orbit {
     position: relative;
@@ -4395,4 +4397,74 @@ body.header-menu-open {
   -webkit-filter: none !important;
   opacity: 1 !important;
   mix-blend-mode: normal !important;
+}
+
+
+/* HERO ATHLETE CUTOUT */
+.hero-product-orbit {
+  position: relative;
+  overflow: visible;
+  isolation: isolate;
+}
+
+.hero-athlete-cutout {
+  position: absolute;
+  z-index: 2;
+
+  height: 112%;
+  max-height: 760px;
+  max-width: 82%;
+  width: auto;
+
+  left: 0;
+  right: 0;
+  bottom: -4%;
+  margin: auto;
+
+  object-fit: contain;
+  object-position: center bottom;
+
+  pointer-events: none;
+  user-select: none;
+
+  filter: drop-shadow(0 18px 28px rgba(0, 0, 0, 0.3));
+}
+
+/* Product PNG stays in foreground */
+.hero-product-pack {
+  position: absolute;
+  z-index: 3;
+  right: 2%;
+  bottom: 9%;
+  width: clamp(105px, 15vw, 175px);
+}
+
+.hero-product-transparent {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Orbit label stays visible */
+.hero-orbit-label {
+  position: absolute;
+  z-index: 4;
+}
+
+@media (max-width: 768px) {
+  .hero-product-orbit {
+    min-height: 300px;
+  }
+
+  .hero-athlete-cutout {
+    height: 102%;
+    max-width: 84%;
+    bottom: -2%;
+  }
+
+  .hero-product-pack {
+    width: clamp(78px, 22vw, 110px);
+    right: 0;
+    bottom: 6%;
+  }
 }

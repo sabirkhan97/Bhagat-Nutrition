@@ -142,6 +142,7 @@ export function HomePage() {
   return (
     <>
       <HeroCarousel />
+     
       <CategorySection />
 
       <div className="trust-strip"><div className="container-wide"><span><ShieldCheck size={16} /> AUTHENTIC BRANDS</span><i /><span><Truck size={16} /> SECURE DELIVERY</span><i /><span><Star size={16} /> CUSTOMER FIRST</span><i /><span><Zap size={16} /> TRAIN WITH INTENT</span></div></div>
