@@ -1,0 +1,48 @@
+{
+  "eyebrow": "QUALITY YOU CAN TRUST",
+  "heading": "Built on",
+  "headingAccent": "proof.",
+  "description": "Every product is backed by quality standards, testing and certifications you can trust. We believe authenticity should never be compromised.",
+  "buttonLabel": "Explore Products",
+  "buttonLink": "/shop",
+  "swapSides": false,
+
+  "certificates": [
+    {
+      "id": "certificate-1",
+      "image": "https://bhagatnutrition.in/cdn/shop/files/WhatsApp_Image_2026-10-20_at_1.04.48_AM.jpg?v=1792481554&width=1800",
+      "alt": "Bhagat Nutrition authorised distributor certificate"
+    },
+    {
+      "id": "certificate-2",
+      "image": "https://bhagatnutrition.in/cdn/shop/files/ChatGPT_Image_Sep_14_2026_07_34_25_PM.png?v=1789394685&width=1800",
+      "alt": "Bhagat Nutrition quality certificate"
+    },
+    {
+      "id": "certificate-3",
+      "image": "https://bhagatnutrition.in/cdn/shop/files/ChatGPT_Image_Sep_14_2026_07_30_27_PM.png?v=1789394507&width=1800",
+      "alt": "Bhagat Nutrition brand certification"
+    }
+  ],
+ 
+"settings": {
+  "desktopWidthPercent": 100,
+
+  "autoplay": true,
+  "slideIntervalSeconds": 3,
+  "transitionSpeedMs": 750,
+  "pauseOnHover": false,
+
+  "headingSize": 60,
+  "paragraphSize": 16,
+
+  "certificatePadding": 20,
+  "imageRadius": 14,
+  "buttonRadius": 8,
+
+  "buttonColor": "#E50914",
+  "backgroundColor": null,
+  "paragraphColor": null
+}
+
+}

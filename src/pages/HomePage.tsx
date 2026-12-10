@@ -11,6 +11,7 @@ import { ProductImage } from '../components/ProductImage';
 import { BrandLogo } from '../components/BrandLogo';
 import CategorySection from '../components/CategorySection';
 import InstagramSection from '../components/InstagramSection';
+import CertificateShowcase from '../components/CertificateShowcase';
 
 const IconMap = { dumbbell: Dumbbell, flame: Flame, zap: Zap, 'heart-pulse': HeartPulse, activity: Zap, 'battery-charging': Zap } as const;
 
@@ -152,6 +153,8 @@ export function HomePage() {
       <StorySlider />
       <VideoSection />
       <WhyChooseUs />
+      <CertificateShowcase />
+
       <Testimonials />
       <InstagramSection />
 
