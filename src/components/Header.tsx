@@ -41,7 +41,7 @@ export function Header() {
   const suggestions = useMemo(() => {
     const value = query.trim().toLowerCase();
 
-    if (value.length < 2) return [];
+    if (!value) return [];
 
     return products
       .filter((product) => {
@@ -401,7 +401,7 @@ export function Header() {
 
                 {/* LIVE RESULTS */}
 
-                {query.trim().length >= 2 && (
+                {query.trim().length >= 1 && (
                   <div className="search-results">
 
                     {suggestions.length > 0 ? (
@@ -540,7 +540,7 @@ export function Header() {
 
                 {/* TRENDING SEARCHES */}
 
-                {query.trim().length < 2 && (
+                {query.trim().length === 0 && (
                   <div className="trending-searches">
                     <span>POPULAR SEARCHES</span>
 
