@@ -23,8 +23,8 @@ function HeroCarousel() {
   }, [slides.length]);
   const slide = slides[active];
   return (
-    <section className="hero-section">
-      <AnimatePresence mode="wait">
+<section className="hero-section" data-theme={document.documentElement.dataset.theme}>
+        <AnimatePresence mode="wait">
         <motion.div key={slide.title} className="hero-slide" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.6 }}>
           <div className="hero-backdrop" style={{ backgroundImage: `url(${slide.image})` }} />
           <div className="hero-grain" />
@@ -65,18 +65,56 @@ function GoalSection() {
   return (
     <section className="section-shell goal-section">
       <div className="container-wide">
-        <div className="section-head-row"><SectionHeading eyebrow="START WITH YOUR WHY" title="WHAT ARE YOU WORKING TOWARDS?" description="Shop smarter. Start with the goal, then find the products that fit your routine." /><Link to="/shop" className="text-link">VIEW ALL GOALS <ArrowRight size={15} /></Link></div>
+
+        <div className="section-head-row">
+          <SectionHeading
+            eyebrow="START WITH YOUR WHY"
+            title="WHAT ARE YOU WORKING TOWARDS?"
+            description="Shop smarter. Start with the goal, then find the products that fit your routine."
+          />
+
+          <Link to="/shop" className="text-link">
+            VIEW ALL GOALS <ArrowRight size={15} />
+          </Link>
+        </div>
+
         <div className="goals-grid">
           {content.goals.map((goal, index) => {
-            const Icon = IconMap[goal.icon as keyof typeof IconMap] ?? Dumbbell;
-            return <Link to={`/goal/${goal.slug}`} className="goal-card" key={goal.id} style={{ backgroundImage: `linear-gradient(90deg,rgba(0,0,0,.89),rgba(0,0,0,.14)),url(${goal.image})`, animationDelay: `${index * 50}ms` }}><div className="goal-card-top"><span>{goal.eyebrow}</span><Icon size={21} /></div><div><h3>{goal.name}</h3><p>{goal.description}</p><span className="goal-arrow"><ArrowRight size={17} /></span></div></Link>;
+            const Icon =
+              IconMap[goal.icon as keyof typeof IconMap] ?? Dumbbell;
+
+            return (
+              <Link
+                to={`/goal/${goal.slug}`}
+                className="goal-card"
+                key={goal.id}
+                style={{
+                  backgroundImage: `url("${goal.image}")`,
+                  animationDelay: `${index * 50}ms`,
+                }}
+              >
+                <div className="goal-card-top">
+                  <span>{goal.eyebrow}</span>
+                  <Icon size={21} />
+                </div>
+
+                <div className="goal-card-content">
+                  <h3>{goal.name}</h3>
+                  <p>{goal.description}</p>
+
+                  <span className="goal-arrow">
+                    <ArrowRight size={17} />
+                  </span>
+                </div>
+              </Link>
+            );
           })}
         </div>
+
       </div>
     </section>
   );
 }
-
 function BrandSection() {
   return (
     <section className="brand-section section-shell">
@@ -146,9 +184,9 @@ export function HomePage() {
       <CategorySection />
 
       <div className="trust-strip"><div className="container-wide"><span><ShieldCheck size={16} /> AUTHENTIC BRANDS</span><i /><span><Truck size={16} /> SECURE DELIVERY</span><i /><span><Star size={16} /> CUSTOMER FIRST</span><i /><span><Zap size={16} /> TRAIN WITH INTENT</span></div></div>
-      <GoalSection />
-      <section className="section-shell bestseller-section"><div className="container-wide"><div className="section-head-row"><SectionHeading eyebrow="THE HEAVY HITTERS" title="BESTSELLERS THAT SHOW UP." description="Popular picks from the Bhagat Nutrition catalogue." /><Link to="/shop" className="text-link">SHOP ALL PRODUCTS <ArrowRight size={15} /></Link></div><div className="product-grid">{featured.map((product, index) => <ProductCard key={product.id} product={product} index={index} />)}</div></div></section>
       <BrandSection />
+      <section className="section-shell bestseller-section"><div className="container-wide"><div className="section-head-row"><SectionHeading eyebrow="THE HEAVY HITTERS" title="BESTSELLERS THAT SHOW UP." description="Popular picks from the Bhagat Nutrition catalogue." /><Link to="/shop" className="text-link">SHOP ALL PRODUCTS <ArrowRight size={15} /></Link></div><div className="product-grid">{featured.map((product, index) => <ProductCard key={product.id} product={product} index={index} />)}</div></div></section>
+      <GoalSection />
       <section className="section-shell new-arrivals-section"><div className="container-wide"><div className="section-head-row"><SectionHeading eyebrow="FRESH ON THE SHELF" title="NEW ARRIVALS. NO EXCUSES." description="Take a look at the latest additions to the collection." /><Link to="/shop?sort=newest" className="text-link">SEE WHAT'S NEW <ArrowRight size={15} /></Link></div><div className="product-grid">{newest.map((product, index) => <ProductCard key={product.id} product={product} index={index} />)}</div></div></section>
       <StorySlider />
       <VideoSection />

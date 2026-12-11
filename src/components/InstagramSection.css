@@ -6,23 +6,21 @@
 
 /* DEFAULT DARK THEME */
 .instagram-section {
-  --ig-bg: #050505;
+  --ig-bg: #080808;
   --ig-card: #111111;
-  --ig-card-hover: #181818;
-  --ig-text: #ffffff;
-  --ig-muted: #929292;
+  --ig-card-hover: #191919;
+  --ig-text: #f5f5f5;
+  --ig-muted: #a09e99;
   --ig-border: rgba(255,255,255,.12);
-  --ig-control-bg: #111111;
-  --ig-control-text: #eeeeee;
+  --ig-control-bg: #151515;
+  --ig-control-text: #f5f5f5;
   --ig-embed-bg: #111111;
   --ig-shadow: 0 12px 30px rgba(0,0,0,.18);
 
   position: relative;
   width: 100%;
   overflow: hidden;
-
   padding: 75px 0 65px;
-
   background: var(--ig-bg);
   color: var(--ig-text);
 
@@ -32,19 +30,18 @@
 }
 
 /* LIGHT THEME */
-:root[data-theme='light'] .instagram-section {
-  --ig-bg: #f4f3ef;
+:root[data-theme="light"] .instagram-section {
+  --ig-bg: #f5f4f1;
   --ig-card: #ffffff;
   --ig-card-hover: #faf9f6;
   --ig-text: #171717;
-  --ig-muted: #686660;
-  --ig-border: rgba(20,20,20,.11);
+  --ig-muted: #686868;
+  --ig-border: rgba(0,0,0,.12);
   --ig-control-bg: #ffffff;
-  --ig-control-text: #242424;
+  --ig-control-text: #171717;
   --ig-embed-bg: #ffffff;
   --ig-shadow: 0 12px 30px rgba(0,0,0,.055);
 }
-
 /* CONTAINER */
 .instagram-container {
   width: min(1440px, calc(100% - 64px));
