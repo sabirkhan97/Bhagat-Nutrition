@@ -6,7 +6,6 @@ import {
   MapPin,
   Phone,
   ShieldCheck,
-  Truck,
   Dumbbell,
   Headphones,
 } from 'lucide-react';
@@ -48,7 +47,11 @@ export function Footer() {
 
           {/* BRAND */}
           <div className="footer-v2-brand">
-            <Link to="/" className="footer-v2-logo">
+            <Link
+              to="/"
+              className="footer-v2-logo footer-v2-logo-button"
+              aria-label="Bhagat Nutrition Home"
+            >
               <BrandLogo />
             </Link>
 
@@ -101,6 +104,7 @@ export function Footer() {
               <Link to="/contact">Contact us</Link>
               <Link to="/contact#faqs">FAQs</Link>
               <Link to="/about">Find our store</Link>
+
               <a
                 href={site.mapsLink}
                 target="_blank"
