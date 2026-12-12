@@ -45,6 +45,46 @@ type StateOption = {
   state_code?: string;
 };
 
+// These keep the state selector usable even if the remote API is unavailable.
+const FALLBACK_INDIAN_STATES: StateOption[] = [
+  'Andaman and Nicobar Islands',
+  'Andhra Pradesh',
+  'Arunachal Pradesh',
+  'Assam',
+  'Bihar',
+  'Chandigarh',
+  'Chhattisgarh',
+  'Dadra and Nagar Haveli and Daman and Diu',
+  'Delhi',
+  'Goa',
+  'Gujarat',
+  'Haryana',
+  'Himachal Pradesh',
+  'Jammu and Kashmir',
+  'Jharkhand',
+  'Karnataka',
+  'Kerala',
+  'Ladakh',
+  'Lakshadweep',
+  'Madhya Pradesh',
+  'Maharashtra',
+  'Manipur',
+  'Meghalaya',
+  'Mizoram',
+  'Nagaland',
+  'Odisha',
+  'Puducherry',
+  'Punjab',
+  'Rajasthan',
+  'Sikkim',
+  'Tamil Nadu',
+  'Telangana',
+  'Tripura',
+  'Uttar Pradesh',
+  'Uttarakhand',
+  'West Bengal',
+].map((name) => ({ name }));
+
 type ApiResponse = {
   error?: boolean;
   msg?: string;
@@ -144,7 +184,7 @@ export function CheckoutPage() {
   const [whatsappNotice, setWhatsappNotice] = useState('');
 
   // Location states
-  const [states, setStates] = useState<StateOption[]>([]);
+  const [states, setStates] = useState<StateOption[]>(FALLBACK_INDIAN_STATES);
   const [cities, setCities] = useState<string[]>([]);
 
   const [statesLoading, setStatesLoading] = useState(false);
@@ -272,7 +312,7 @@ export function CheckoutPage() {
       } catch (error) {
         if (!controller.signal.aborted) {
           console.error('States API error:', error);
-          setStatesError('State list is unavailable. You can enter it manually.');
+          setStatesError('Live state list is unavailable. Showing the built-in state list instead.');
         }
       } finally {
         if (!controller.signal.aborted) {
@@ -906,6 +946,7 @@ export function CheckoutPage() {
               <button
                 type="button"
                 className="detect-location-button"
+                style={{ display: 'inline-flex', visibility: 'visible' }}
                 onClick={detectCurrentLocation}
                 disabled={locationLoading}
               >
@@ -1005,53 +1046,52 @@ export function CheckoutPage() {
                 <label className={errors.city ? 'field-error' : ''}>
                   CITY *
 
-                  {cities.length > 0 ? (
-                    <select
-                      value={form.city}
-                      onChange={(event) =>
-                        update('city', event.target.value)
-                      }
-                      aria-invalid={Boolean(errors.city)}
-                    >
-                      <option value="">Select city</option>
+                  <select
+                    value={citiesError ? '' : form.city}
+                    onChange={(event) =>
+                      update('city', event.target.value)
+                    }
+                    disabled={!form.state || citiesLoading || cities.length === 0}
+                    aria-invalid={Boolean(errors.city)}
+                  >
+                    <option value="">
+                      {!form.state
+                        ? 'Select state first'
+                        : citiesLoading
+                          ? 'Loading cities...'
+                          : cities.length > 0
+                            ? 'Select city'
+                            : 'City list unavailable'}
+                    </option>
 
-                      {form.city &&
-                        !cities.includes(form.city) && (
-                          <option value={form.city}>
-                            {form.city}
-                          </option>
-                        )}
+                    {form.city && !cities.includes(form.city) && !citiesError && (
+                      <option value={form.city}>{form.city}</option>
+                    )}
 
-                      {cities.map((city) => (
-                        <option key={city} value={city}>
-                          {city}
-                        </option>
-                      ))}
-                    </select>
-                  ) : (
-                    <input
-                      type="text"
-                      value={form.city}
-                      onChange={(event) =>
-                        update('city', event.target.value)
-                      }
-                      placeholder={
-                        citiesLoading ? 'Loading cities...' : 'Enter city'
-                      }
-                      aria-invalid={Boolean(errors.city)}
-                    />
-                  )}
+                    {cities.map((city) => (
+                      <option key={city} value={city}>
+                        {city}
+                      </option>
+                    ))}
+                  </select>
 
                   {citiesLoading && (
-                    <small className="field-hint">
-                      Loading cities...
-                    </small>
+                    <small className="field-hint">Loading cities...</small>
                   )}
 
                   {citiesError && (
-                    <small className="field-hint">
-                      Enter your city manually.
-                    </small>
+                    <>
+                      <small className="field-hint">
+                        City dropdown could not load. Enter your city manually.
+                      </small>
+                      <input
+                        type="text"
+                        value={form.city}
+                        onChange={(event) => update('city', event.target.value)}
+                        placeholder="Enter city manually"
+                        aria-invalid={Boolean(errors.city)}
+                      />
+                    </>
                   )}
 
                   {errors.city && (
@@ -1064,49 +1104,35 @@ export function CheckoutPage() {
                 <label className={errors.state ? 'field-error' : ''}>
                   STATE *
 
-                  {states.length > 0 ? (
-                    <select
-                      value={form.state}
-                      onChange={(event) =>
-                        handleStateChange(event.target.value)
-                      }
-                      aria-invalid={Boolean(errors.state)}
-                    >
-                      <option value="">Select state</option>
+                  <select
+                    value={form.state}
+                    onChange={(event) =>
+                      handleStateChange(event.target.value)
+                    }
+                    aria-invalid={Boolean(errors.state)}
+                  >
+                    <option value="">
+                      {statesLoading ? 'Loading states...' : 'Select state'}
+                    </option>
 
-                      {form.state &&
-                        !states.some(
-                          (state) => state.name === form.state
-                        ) && (
-                          <option value={form.state}>
-                            {form.state}
-                          </option>
-                        )}
+                    {form.state &&
+                      !states.some((state) => state.name === form.state) && (
+                        <option value={form.state}>{form.state}</option>
+                      )}
 
-                      {states.map((state) => (
-                        <option key={state.name} value={state.name}>
-                          {state.name}
-                        </option>
-                      ))}
-                    </select>
-                  ) : (
-                    <input
-                      type="text"
-                      value={form.state}
-                      onChange={(event) =>
-                        handleStateChange(event.target.value)
-                      }
-                      placeholder={
-                        statesLoading ? 'Loading states...' : 'Enter state'
-                      }
-                      aria-invalid={Boolean(errors.state)}
-                    />
+                    {states.map((state) => (
+                      <option key={state.name} value={state.name}>
+                        {state.name}
+                      </option>
+                    ))}
+                  </select>
+
+                  {statesLoading && (
+                    <small className="field-hint">Loading Indian states...</small>
                   )}
 
                   {statesError && (
-                    <small className="field-hint">
-                      Enter your state manually.
-                    </small>
+                    <small className="field-hint">{statesError}</small>
                   )}
 
                   {errors.state && (
