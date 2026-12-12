@@ -13,7 +13,6 @@ import { AboutPage } from '../pages/AboutPage';
 import { ContactPage } from '../pages/ContactPage';
 import { CheckoutPage } from '../pages/CheckoutPage';
 import { NotFoundPage } from '../pages/NotFoundPage';
-import { AdminPage } from '../pages/AdminPage';
 
 function AppShell() {
   const location = useLocation();
@@ -54,7 +53,6 @@ function AppShell() {
         <Route path="/contact" element={<ContactPage />} />
         <Route path="/checkout" element={<CheckoutPage />} />
         <Route path="*" element={<NotFoundPage />} />
-        <Route path="/admin" element={<AdminPage />} />
       </Routes>
       <Footer />
       <FloatingWhatsApp />
